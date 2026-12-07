@@ -79,6 +79,15 @@ Two React word games demonstrating frontend state modelling, deterministic scori
 - **45 automated tests**, type checking and production build; screenshots and Node.js 22/24 CI.
 - Original demonstration clues; no LLM runtime or live email calls are needed to explore the games.
 
+### [RWM — governed wealth onboarding](https://github.com/aliazizy/rwm-onboarding-workflows)
+
+An adviser/client onboarding pilot with reviewed document extraction, role-scoped case work and durable human-approved workflows.
+
+- Python/FastAPI and Next.js/React/TypeScript, with PostgreSQL row-level security and guarded database commands.
+- Versioned intake, evidence review, permission checks and revision-bound confirmations.
+- Verified locally with **282 backend tests**, **29 frontend tests** and a production-build walkthrough using fictional accounts.
+- Public source release under MIT; this is pilot engineering, not a production banking or regulatory-certification claim.
+
 ## Engineering approach
 
 - **Use AI deliberately:** decide what benefits from a model and what should remain a deterministic rule or calculation.
@@ -114,5 +123,6 @@ The figures above describe my professional VOSAIO work, not benchmark results fr
 - **Optima:** a local/trusted-use API without authentication; restrict access accordingly.
 - **Nila:** fictional accounts and illustrative progress; no certification or measured learning-outcome claim.
 - **Travel Route Intelligence:** live-provider output quality is not independently verified; persisted editing and production access controls remain future work.
+- **RWM:** onboarding pilot with fictional screenshots; no connected banking/KYC service or production LangGraph runtime is claimed.
 - **Word Games:** local demonstration; client-side answers are inspectable, with no authoritative leaderboard or anti-cheat guarantee.
 - **Vacancy Market Explorer:** exploratory analysis with publication-timing caveats, not a validated hiring forecast.
