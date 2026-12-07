@@ -6,7 +6,11 @@ I work with business users to turn complex workflows into useful software, from 
 
 My current focus is reliable AI applications: agents with clear tool permissions, retrieval grounded in relevant data, measurable evaluations, and human review where decisions need accountability.
 
-[LinkedIn](https://www.linkedin.com/in/ali-yengejeh/) · [Featured project: Governed Wealth Agents](https://github.com/aliazizy/governed-wealth-agents)
+[LinkedIn](https://www.linkedin.com/in/ali-yengejeh/) · **Featured projects:** [Governed Wealth Agents](https://github.com/aliazizy/governed-wealth-agents) · [Optima](https://github.com/aliazizy/optima-invoice-review) · [Nila](https://github.com/aliazizy/nila-learning-platform) · [Travel Route Intelligence](https://github.com/aliazizy/travel-route-intelligence)
+
+[![Governed Wealth Agents — fictional family dashboard](https://raw.githubusercontent.com/aliazizy/governed-wealth-agents/main/docs/images/family-dashboard.jpg)](https://github.com/aliazizy/governed-wealth-agents)
+
+*Featured preview: Governed Wealth Agents, using fictional demonstration data.*
 
 ## Production delivery
 
