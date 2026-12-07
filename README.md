@@ -43,6 +43,17 @@ A wealth-management demonstration with specialist agents, role-scoped records an
 
 **Status:** public, MIT-licensed demonstration with fictional data, screenshots, a disposable local preview and offline regression tests. It does not execute trades or transfer funds.
 
+### [Nila — governed learning workflows](https://github.com/aliazizy/nila-learning-platform)
+
+A GCSE learning-platform prototype with separate pupil, guardian, educator and administrator workflows.
+
+- React/TypeScript and Node/Express, with learner-scoped access and educator-owned resources.
+- Flashcards, practice/exam assessments, classroom state and reviewed knowledge sources.
+- Approval-only lexical retrieval, citation checks and human review of generated study materials.
+- Eleven regression scripts, a disposable local demo and documented persistence limits.
+
+**Status:** public, MIT-licensed portfolio demonstration using fictional accounts and illustrative progress. No independent compliance certification or measured educational outcomes are claimed.
+
 ## Engineering approach
 
 - **Use AI deliberately:** decide what benefits from a model and what should remain a deterministic rule or calculation.
