@@ -18,6 +18,10 @@ At **VOSAIO Travel**, I delivered production LangGraph workflows with retrieval 
 
 ## Selected work
 
+### [AIO Chat — SSE showcase](https://github.com/aliazizy/aio-chat-sse)
+
+A React/TypeScript and FastAPI demonstration of real POST-based SSE: incremental replies, cancellation, saved partial text and visible failure states, with a local scripted provider and synthetic data. Includes an event inspector, screenshots, 24 API/parser tests and five real-HTTP transport checks.
+
 ### [LangGraph Quote Review](https://github.com/aliazizy/langgraph-quote-review)
 
 A synthetic travel-quote workflow showing real LangGraph orchestration, SQLite checkpoints, bounded tools and human approval before saving a quote.
@@ -118,6 +122,7 @@ I'm interested in hands-on forward deployed, applied AI and technical leadership
 
 The figures above describe my professional VOSAIO work, not benchmark results from these portfolio projects. The public projects use their own documented implementations and sample data.
 
+- **AIO Chat SSE:** local scripted-provider showcase, with demo session isolation; no live model, retrieval or production authentication claim.
 - **LangGraph Quote Review:** synthetic data and a scripted policy by default; optional live model adapter is not endpoint-verified. No production authentication server or multi-worker execution claim.
 - **Governed Wealth Agents:** a single-workspace demonstration with illustrative financial records; no trading or fund transfers.
 - **Optima:** a local/trusted-use API without authentication; restrict access accordingly.
