@@ -54,6 +54,16 @@ A GCSE learning-platform prototype with separate pupil, guardian, educator and a
 
 **Status:** public, MIT-licensed portfolio demonstration using fictional accounts and illustrative progress. No independent compliance certification or measured educational outcomes are claimed.
 
+### [UK Vacancy Market Explorer](https://github.com/aliazizy/uk-vacancy-market-explorer)
+
+A standalone interactive dashboard exploring sector vacancy growth and lagged FTSE returns.
+
+- Plain JavaScript and SVG charts with embedded aggregate data and no build step.
+- Historical comparisons, scatter plots, saved audit evidence and reproducible arithmetic checks.
+- Explicit treatment of publication timing, revised observations and uncertain forecast interpretation.
+
+**Status:** public exploratory snapshot. Original forecasts are off by default; this is not a validated hiring forecast.
+
 ## Engineering approach
 
 - **Use AI deliberately:** decide what benefits from a model and what should remain a deterministic rule or calculation.
