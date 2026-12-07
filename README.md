@@ -18,6 +18,14 @@ At **VOSAIO Travel**, I delivered production LangGraph workflows with retrieval 
 
 ## Selected work
 
+### [Room Studio — Three.js hotel room](https://github.com/aliazizy/threejs-hotel-room)
+
+An interactive cutaway hotel room built with Three.js, React and TypeScript: original procedural geometry, orbit/zoom controls, raycast object selection and adjustable lights and curtains.
+
+- React state drives 3D materials, lights and curtain transformations, with keyboard-accessible HTML controls.
+- Clearly labelled simulated temperature and power dashboard; no connected devices or production digital-twin claim.
+- Seven simulation tests, production build and desktop/mobile browser verification, with screenshots and CI.
+
 ### [AIO Chat — SSE showcase](https://github.com/aliazizy/aio-chat-sse)
 
 A React/TypeScript and FastAPI demonstration of real POST-based SSE: incremental replies, cancellation, saved partial text and visible failure states, with a local scripted provider and synthetic data. Includes an event inspector, screenshots, 24 API/parser tests and five real-HTTP transport checks.
@@ -122,6 +130,7 @@ I'm interested in hands-on forward deployed, applied AI and technical leadership
 
 The figures above describe my professional VOSAIO work, not benchmark results from these portfolio projects. The public projects use their own documented implementations and sample data.
 
+- **Room Studio:** new Three.js/WebGL portfolio study with synthetic room telemetry, not previous commercial 3D delivery or an engineering digital twin.
 - **AIO Chat SSE:** local scripted-provider showcase, with demo session isolation; no live model, retrieval or production authentication claim.
 - **LangGraph Quote Review:** synthetic data and a scripted policy by default; optional live model adapter is not endpoint-verified. No production authentication server or multi-worker execution claim.
 - **Governed Wealth Agents:** a single-workspace demonstration with illustrative financial records; no trading or fund transfers.
