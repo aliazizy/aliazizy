@@ -71,6 +71,14 @@ A standalone interactive dashboard exploring sector vacancy growth and lagged FT
 - Historical comparisons, scatter plots, saved audit evidence and reproducible arithmetic checks.
 - Explicit treatment of publication timing, revised observations and uncertain forecast interpretation.
 
+### [Word Games — interactive puzzles](https://github.com/aliazizy/word-games-suite)
+
+Two React word games demonstrating frontend state modelling, deterministic scoring, saved progress and shareable challenges.
+
+- React/TypeScript interfaces, pure game rules and a small Node.js API.
+- **45 automated tests**, type checking and production build; screenshots and Node.js 22/24 CI.
+- Original demonstration clues; no LLM runtime or live email calls are needed to explore the games.
+
 ## Engineering approach
 
 - **Use AI deliberately:** decide what benefits from a model and what should remain a deterministic rule or calculation.
@@ -106,4 +114,5 @@ The figures above describe my professional VOSAIO work, not benchmark results fr
 - **Optima:** a local/trusted-use API without authentication; restrict access accordingly.
 - **Nila:** fictional accounts and illustrative progress; no certification or measured learning-outcome claim.
 - **Travel Route Intelligence:** live-provider output quality is not independently verified; persisted editing and production access controls remain future work.
+- **Word Games:** local demonstration; client-side answers are inspectable, with no authoritative leaderboard or anti-cheat guarantee.
 - **Vacancy Market Explorer:** exploratory analysis with publication-timing caveats, not a validated hiring forecast.
