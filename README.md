@@ -21,7 +21,7 @@ An itinerary-to-map application that turns a travel brief into structured places
 
 **Status:** public MVP. Provider adapters are implemented; live-provider availability and output quality require separate verification. Persisted itinerary editing and production access controls are not yet implemented.
 
-### Optima — invoice extraction and human review
+### [Optima — invoice extraction and human review](https://github.com/aliazizy/optima-invoice-review)
 
 A document-processing application that extracts an editable invoice draft and saves it only after submission.
 
@@ -30,7 +30,7 @@ A document-processing application that extracts an editable invoice draft and sa
 - Explicit separation between extraction, user review and persistence; sample extraction mode for local demonstrations.
 - Automated tests covering document formats, validation, persistence, filtering and retry conflicts.
 
-**Status:** local/trusted-use demonstration. A public source release is being prepared. The current API has no authentication; it is not presented as a secure public accounting service.
+**Status:** public, MIT-licensed local/trusted-use demonstration with synthetic examples, screenshots and offline CI tests. The current API has no authentication; use it on a trusted local network.
 
 ### Family-office agents — governed specialist workflows
 
