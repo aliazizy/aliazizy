@@ -6,7 +6,7 @@ I work with business users to turn complex workflows into useful software, from 
 
 My current focus is reliable AI applications: agents with clear tool permissions, retrieval grounded in relevant data, measurable evaluations, and human review where decisions need accountability.
 
-[LinkedIn](https://www.linkedin.com/in/ali-yengejeh/) · **Featured projects:** [Governed Wealth Agents](https://github.com/aliazizy/governed-wealth-agents) · [Optima](https://github.com/aliazizy/optima-invoice-review) · [Nila](https://github.com/aliazizy/nila-learning-platform) · [Travel Route Intelligence](https://github.com/aliazizy/travel-route-intelligence)
+[LinkedIn](https://www.linkedin.com/in/ali-yengejeh/) · **Featured projects:** [LangGraph Quote Review](https://github.com/aliazizy/langgraph-quote-review) · [Governed Wealth Agents](https://github.com/aliazizy/governed-wealth-agents) · [Optima](https://github.com/aliazizy/optima-invoice-review) · [Nila](https://github.com/aliazizy/nila-learning-platform) · [Travel Route Intelligence](https://github.com/aliazizy/travel-route-intelligence)
 
 [![Governed Wealth Agents — fictional family dashboard](https://raw.githubusercontent.com/aliazizy/governed-wealth-agents/main/docs/images/family-dashboard.jpg)](https://github.com/aliazizy/governed-wealth-agents)
 
@@ -17,6 +17,15 @@ My current focus is reliable AI applications: agents with clear tool permissions
 At **VOSAIO Travel**, I delivered production LangGraph workflows with retrieval over **1M+ historical records**. Across **5,000 held-out quotes**, more than **95% of predicted quotation totals were within ±5% of historical reference prices**.
 
 ## Selected work
+
+### [LangGraph Quote Review](https://github.com/aliazizy/langgraph-quote-review)
+
+A synthetic travel-quote workflow showing real LangGraph orchestration, SQLite checkpoints, bounded tools and human approval before saving a quote.
+
+- Persisted review pauses and restart recovery using `interrupt` and `Command(resume=...)`.
+- Server-side thread ownership, tenant-scoped rates, strict schemas and version-bound approval checks.
+- Deterministic pricing, bounded retries and idempotent approval replay.
+- **31/31 synthetic workflow checks passed**, with an executable results table and offline GitHub Actions checks. These measure workflow correctness, not live-model accuracy or the professional VOSAIO results above.
 
 ### [Family-office agents — governed specialist workflows](https://github.com/aliazizy/governed-wealth-agents)
 
@@ -92,6 +101,7 @@ I'm interested in hands-on forward deployed, applied AI and technical leadership
 
 The figures above describe my professional VOSAIO work, not benchmark results from these portfolio projects. The public projects use their own documented implementations and sample data.
 
+- **LangGraph Quote Review:** synthetic data and a scripted policy by default; optional live model adapter is not endpoint-verified. No production authentication server or multi-worker execution claim.
 - **Governed Wealth Agents:** a single-workspace demonstration with illustrative financial records; no trading or fund transfers.
 - **Optima:** a local/trusted-use API without authentication; restrict access accordingly.
 - **Nila:** fictional accounts and illustrative progress; no certification or measured learning-outcome claim.
