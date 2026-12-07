@@ -32,7 +32,7 @@ A document-processing application that extracts an editable invoice draft and sa
 
 **Status:** public, MIT-licensed local/trusted-use demonstration with synthetic examples, screenshots and offline CI tests. The current API has no authentication; use it on a trusted local network.
 
-### Family-office agents — governed specialist workflows
+### [Family-office agents — governed specialist workflows](https://github.com/aliazizy/governed-wealth-agents)
 
 A wealth-management demonstration with specialist agents, role-scoped records and human-reviewed change proposals.
 
@@ -41,7 +41,7 @@ A wealth-management demonstration with specialist agents, role-scoped records an
 - Persistent run history, tool traces, review queues and reproducible scenario snapshots.
 - Approval rechecks permissions and current records before applying proposed changes.
 
-**Status:** private demonstration using illustrative data and assumptions. Publication rights and release preparation are being reviewed. It does not execute trades, transfer funds or provide a production banking service.
+**Status:** public, MIT-licensed demonstration with fictional data, screenshots, a disposable local preview and offline regression tests. It does not execute trades or transfer funds.
 
 ## Engineering approach
 
