@@ -1,0 +1,72 @@
+# Ali Azizi
+
+**Forward Deployed AI Engineer | Python, TypeScript & C# | London**
+
+I work with business users to turn complex workflows into useful software, from discovery and architecture through implementation, deployment and iteration. My background spans travel, wealth management, banking, transport and energy.
+
+My current focus is reliable AI applications: agents with clear tool permissions, retrieval grounded in relevant data, measurable evaluations, and human review where decisions need accountability.
+
+[LinkedIn](https://www.linkedin.com/in/ali-yengejeh/) · [Public project: Travel Route Intelligence](https://github.com/aliazizy/travel-route-intelligence)
+
+## Selected work
+
+### [Travel Route Intelligence](https://github.com/aliazizy/travel-route-intelligence)
+
+An itinerary-to-map application that turns a travel brief into structured places, an ordered journey, route geometry and a reviewable timeline.
+
+- Python/FastAPI backend with Pydantic contracts and React/TypeScript/Leaflet frontend.
+- Implemented adapters for Azure OpenAI extraction, Google geocoding and OpenRouteService routing, alongside deterministic mock providers.
+- Separate extraction, place resolution, deterministic sequencing and GeoJSON generation.
+- Provider tests, visible warnings and a credential-free mock workflow.
+
+**Status:** public MVP. Provider adapters are implemented; live-provider availability and output quality require separate verification. Persisted itinerary editing and production access controls are not yet implemented.
+
+### Optima — invoice extraction and human review
+
+A document-processing application that extracts an editable invoice draft and saves it only after submission.
+
+- Python/FastAPI, Gemini structured extraction, Streamlit and a native Android client.
+- Validation, decimal monetary fields, transactional SQLite storage and idempotent submissions.
+- Explicit separation between extraction, user review and persistence; sample extraction mode for local demonstrations.
+- Automated tests covering document formats, validation, persistence, filtering and retry conflicts.
+
+**Status:** local/trusted-use demonstration. A public source release is being prepared. The current API has no authentication; it is not presented as a secure public accounting service.
+
+### Family-office agents — governed specialist workflows
+
+A wealth-management demonstration with specialist agents, role-scoped records and human-reviewed change proposals.
+
+- Node.js and Gemini native tool calling, with server-side permission checks.
+- Portfolio, liquidity, compliance and coordinator reviews; bounded strategy tools backed by deterministic calculations.
+- Persistent run history, tool traces, review queues and reproducible scenario snapshots.
+- Approval rechecks permissions and current records before applying proposed changes.
+
+**Status:** private demonstration using illustrative data and assumptions. Publication rights and release preparation are being reviewed. It does not execute trades, transfer funds or provide a production banking service.
+
+## Engineering approach
+
+- **Use AI deliberately:** decide what benefits from a model and what should remain a deterministic rule or calculation.
+- **Make state explicit:** persist workflow progress and distinguish drafts, confirmations, approvals and completed actions.
+- **Design for failure:** timeouts, bounded retries, provider fallbacks where appropriate, idempotency and visible error states.
+- **Evaluate behavior:** test ordinary journeys, edge cases, tool use, retrieval and failure paths; inspect traces and user feedback.
+- **Keep authority in code:** validate schemas and enforce permissions at service/tool boundaries, with human approval for sensitive changes.
+- **Own the whole slice:** API and data design, usable interfaces, deployment, documentation and support.
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Backend and APIs | Python, FastAPI, C#/.NET, Node.js |
+| Interfaces | React, TypeScript, Next.js |
+| Applied AI | LangGraph, RAG, structured outputs, tool calling, evaluation and human review |
+| Data and messaging | PostgreSQL, SQL Server, SQLite, Kafka, Azure Service Bus and Event Hubs |
+| Cloud and delivery | Azure, AWS, selected GCP services, Terraform, Bicep, Docker and CI/CD |
+| AI-assisted engineering | Claude Code and Codex, supported by code review and automated tests |
+
+My production LangGraph experience comes from VOSAIO Travel. The portfolio projects above have their own explicitly documented implementation and maturity; they should not be read as copies of an employer's production systems.
+
+## Connect
+
+I'm interested in hands-on forward deployed, applied AI and technical leadership work where engineering decisions make a measurable difference to users.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ali-yengejeh/).
