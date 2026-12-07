@@ -6,31 +6,13 @@ I work with business users to turn complex workflows into useful software, from 
 
 My current focus is reliable AI applications: agents with clear tool permissions, retrieval grounded in relevant data, measurable evaluations, and human review where decisions need accountability.
 
-[LinkedIn](https://www.linkedin.com/in/ali-yengejeh/) · [Public project: Travel Route Intelligence](https://github.com/aliazizy/travel-route-intelligence)
+[LinkedIn](https://www.linkedin.com/in/ali-yengejeh/) · [Featured project: Governed Wealth Agents](https://github.com/aliazizy/governed-wealth-agents)
+
+## Production delivery
+
+At **VOSAIO Travel**, I delivered production LangGraph workflows with retrieval over **1M+ historical records**. Across **5,000 held-out quotes**, more than **95% of predicted quotation totals were within ±5% of historical reference prices**.
 
 ## Selected work
-
-### [Travel Route Intelligence](https://github.com/aliazizy/travel-route-intelligence)
-
-An itinerary-to-map application that turns a travel brief into structured places, an ordered journey, route geometry and a reviewable timeline.
-
-- Python/FastAPI backend with Pydantic contracts and React/TypeScript/Leaflet frontend.
-- Implemented adapters for Azure OpenAI extraction, Google geocoding and OpenRouteService routing, alongside deterministic mock providers.
-- Separate extraction, place resolution, deterministic sequencing and GeoJSON generation.
-- Provider tests, visible warnings and a credential-free mock workflow.
-
-**Status:** public MVP. Provider adapters are implemented; live-provider availability and output quality require separate verification. Persisted itinerary editing and production access controls are not yet implemented.
-
-### [Optima — invoice extraction and human review](https://github.com/aliazizy/optima-invoice-review)
-
-A document-processing application that extracts an editable invoice draft and saves it only after submission.
-
-- Python/FastAPI, Gemini structured extraction, Streamlit and a native Android client.
-- Validation, decimal monetary fields, transactional SQLite storage and idempotent submissions.
-- Explicit separation between extraction, user review and persistence; sample extraction mode for local demonstrations.
-- Automated tests covering document formats, validation, persistence, filtering and retry conflicts.
-
-**Status:** public, MIT-licensed local/trusted-use demonstration with synthetic examples, screenshots and offline CI tests. The current API has no authentication; use it on a trusted local network.
 
 ### [Family-office agents — governed specialist workflows](https://github.com/aliazizy/governed-wealth-agents)
 
@@ -41,7 +23,14 @@ A wealth-management demonstration with specialist agents, role-scoped records an
 - Persistent run history, tool traces, review queues and reproducible scenario snapshots.
 - Approval rechecks permissions and current records before applying proposed changes.
 
-**Status:** public, MIT-licensed demonstration with fictional data, screenshots, a disposable local preview and offline regression tests. It does not execute trades or transfer funds.
+### [Optima — invoice extraction and human review](https://github.com/aliazizy/optima-invoice-review)
+
+A document-processing application that extracts an editable invoice draft and saves it only after submission.
+
+- Python/FastAPI, Gemini structured extraction, Streamlit and a native Android client.
+- Validation, decimal monetary fields, transactional SQLite storage and idempotent submissions.
+- Explicit separation between extraction, user review and persistence; sample extraction mode for local demonstrations.
+- Automated tests covering document formats, validation, persistence, filtering and retry conflicts.
 
 ### [Nila — governed learning workflows](https://github.com/aliazizy/nila-learning-platform)
 
@@ -52,7 +41,14 @@ A GCSE learning-platform prototype with separate pupil, guardian, educator and a
 - Approval-only lexical retrieval, citation checks and human review of generated study materials.
 - Eleven regression scripts, a disposable local demo and documented persistence limits.
 
-**Status:** public, MIT-licensed portfolio demonstration using fictional accounts and illustrative progress. No independent compliance certification or measured educational outcomes are claimed.
+### [Travel Route Intelligence](https://github.com/aliazizy/travel-route-intelligence)
+
+An itinerary-to-map application that turns a travel brief into structured places, an ordered journey, route geometry and a reviewable timeline.
+
+- Python/FastAPI backend with Pydantic contracts and React/TypeScript/Leaflet frontend.
+- Implemented adapters for Azure OpenAI extraction, Google geocoding and OpenRouteService routing, alongside deterministic mock providers.
+- Separate extraction, place resolution, deterministic sequencing and GeoJSON generation.
+- Provider tests, visible warnings and a credential-free mock workflow.
 
 ### [UK Vacancy Market Explorer](https://github.com/aliazizy/uk-vacancy-market-explorer)
 
@@ -61,8 +57,6 @@ A standalone interactive dashboard exploring sector vacancy growth and lagged FT
 - Plain JavaScript and SVG charts with embedded aggregate data and no build step.
 - Historical comparisons, scatter plots, saved audit evidence and reproducible arithmetic checks.
 - Explicit treatment of publication timing, revised observations and uncertain forecast interpretation.
-
-**Status:** public exploratory snapshot. Original forecasts are off by default; this is not a validated hiring forecast.
 
 ## Engineering approach
 
@@ -84,10 +78,18 @@ A standalone interactive dashboard exploring sector vacancy growth and lagged FT
 | Cloud and delivery | Azure, AWS, selected GCP services, Terraform, Bicep, Docker and CI/CD |
 | AI-assisted engineering | Claude Code and Codex, supported by code review and automated tests |
 
-My production LangGraph experience comes from VOSAIO Travel. The portfolio projects above have their own explicitly documented implementation and maturity; they should not be read as copies of an employer's production systems.
-
 ## Connect
 
 I'm interested in hands-on forward deployed, applied AI and technical leadership work where engineering decisions make a measurable difference to users.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/ali-yengejeh/).
+
+## Project scope and limitations
+
+The figures above describe my professional VOSAIO work, not benchmark results from these portfolio projects. The public projects use their own documented implementations and sample data.
+
+- **Governed Wealth Agents:** a single-workspace demonstration with illustrative financial records; no trading or fund transfers.
+- **Optima:** a local/trusted-use API without authentication; restrict access accordingly.
+- **Nila:** fictional accounts and illustrative progress; no certification or measured learning-outcome claim.
+- **Travel Route Intelligence:** live-provider output quality is not independently verified; persisted editing and production access controls remain future work.
+- **Vacancy Market Explorer:** exploratory analysis with publication-timing caveats, not a validated hiring forecast.
